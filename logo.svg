@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Known Houses">
+  <rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#0f2a43"/>
+  <path d="M9 20.5 20 11l11 9.5" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.5 19.5v10h15v-10" stroke="#0b7a75" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+  <rect x="18" y="23" width="4" height="6.5" fill="#ffffff"/>
+</svg>
