@@ -1,0 +1,13 @@
+# Pages CMS configuration for knownhouses.com
+# Edit this site's pages at https://app.pagescms.org
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  rename: safe
+content:
+  - name: pages
+    label: Pages
+    type: file
+    path: index.html
+    fields:
+      - { name: body, label: Page body, type: rich-text }
