@@ -58,7 +58,7 @@ footer .fnav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
  .secs h2{font-size:1.15rem}
  .secs .lead{display:none}
 }
-</style><link rel="stylesheet" href="/style.css?v=3"><link rel="stylesheet" href="/img-living.css?v=1"><link rel="stylesheet" href="/img-suburban.css?v=1"><link rel="stylesheet" href="/img-bedroom.css?v=1"><style>
+</style><link rel="stylesheet" href="/style.css?v=4"><link rel="stylesheet" href="/img-living.css?v=1"><link rel="stylesheet" href="/img-suburban.css?v=1"><link rel="stylesheet" href="/img-bedroom.css?v=1"><style>
 .kh-share{max-width:62rem;margin:1.6rem auto .6rem;padding:0 1.1rem;display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .kh-share .t{font-weight:700;color:#0f2a43;font-size:.9rem;margin-inline-end:.25rem}
 .kh-share a,.kh-share button{display:inline-flex;align-items:center;border:1px solid #cfd9e4;background:#fff;color:#0f2a43;text-decoration:none;border-radius:999px;padding:.55rem .9rem;font-size:.88rem;font-weight:600;line-height:1;cursor:pointer;font-family:inherit}
@@ -78,7 +78,15 @@ footer .fnav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
 <meta name="twitter:title" content="Known Houses | Home Buying, Renting and Moving Guides">
 <meta name="twitter:description" content="Free plain-English checklists for viewing a home, renting, buying and moving. Independent guide for buyers and renters.">
 <meta name="twitter:image" content="https://knownhouses.com/og-home.png">
-</head><body><header class="site"><div class="wrap bar"><a class="brand" href="/">Known<span>Houses</span></a><nav><a href="/">Home</a><a href="/services/contrats-factures.html">Writing</a><a href="/buying-checklist.html">Property</a><a href="/shop.html">Products</a><a href="/store.html">Babouches</a><a href="https://qatar.knownhouses.com/">Qatar</a><a href="https://salatrir-tech.github.io/domains/">Domains</a><a href="/articles.html">Articles</a></nav></div></header><section class="hero"><div class="wrap"><h1>Clear checklists for buying, renting and moving home</h1><p>Free, plain-English guides that help you look at a property with confidence, ask the right questions and avoid avoidable mistakes. For buyers and renters anywhere.</p><a class="btn p" href="/viewing-checklist.html">Start with the viewing checklist</a><a class="btn o" href="/partner.html">Partner with us</a><a class="btn g" href="https://wa.me/212612605737?text=Hello%2C%20I%20found%20Known%20Houses%20and%20I%20am%20interested%20in%20a%20partnership.">WhatsApp +212 612 605 737</a><a class="btn d" href="#sections">All sections · كل الأقسام</a></div></section><section id="sections" class="secs"><div class="wrap">
+</head><body><header class="site"><div class="wrap bar"><a class="brand" href="/">Known<span>Houses</span></a><nav><a href="/">Home</a><a href="/services/contrats-factures.html">Writing</a><a href="/buying-checklist.html">Property</a><a href="/shop.html">Products</a><a href="/store.html">Babouches</a><a href="https://qatar.knownhouses.com/">Qatar</a><a href="https://salatrir-tech.github.io/domains/">Domains</a><a href="/articles.html">Articles</a></nav></div></header><section class="hero"><div class="wrap"><h1>Clear checklists for buying, renting and moving home</h1><p>Free, plain-English guides that help you look at a property with confidence, ask the right questions and avoid avoidable mistakes. For buyers and renters anywhere.</p><a class="btn p" href="/viewing-checklist.html">Start with the viewing checklist</a><a class="btn o" href="/partner.html">Partner with us</a><a class="btn g" href="https://wa.me/212612605737?text=Hello%2C%20I%20found%20Known%20Houses%20and%20I%20am%20interested%20in%20a%20partnership.">WhatsApp +212 612 605 737</a><a class="btn d" href="#sections">All sections · كل الأقسام</a></div></section><div class="kh-share kh-share-top" data-url="https://knownhouses.com/">
+  <span class="t">Share</span>
+  <a class="wa" href="https://wa.me/?text=Take%20a%20look%3A%20https%3A%2F%2Fknownhouses.com%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fknownhouses.com%2F" target="_blank" rel="noopener noreferrer">Facebook</a>
+  <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fknownhouses.com%2F&amp;text=Home%20Buying%2C%20Renting%20and%20Moving%20Checklists%20%7C%20Known%20Houses" target="_blank" rel="noopener noreferrer">X</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fknownhouses.com%2F&amp;text=Home%20Buying%2C%20Renting%20and%20Moving%20Checklists%20%7C%20Known%20Houses" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <button type="button" class="c" data-done="Link copied">Copy link</button>
+</div>
+<section id="sections" class="secs"><div class="wrap">
 <h2>Sections · الأقسام</h2>
 <p class="lead">Everything on this site in one place: writing services, property guides, digital products, the babouches store, Qatar offers, domains for sale and articles.</p>
 <div class="secgrid"><a class="sec" href="/services/contrats-factures.html">
@@ -132,12 +140,12 @@ footer .fnav a{color:#fff;text-decoration:none;font-size:.9rem;opacity:.9}
   <button type="button" class="c" data-done="Link copied">Copy link</button>
 </div>
 <script>
-(function(){var b=document.querySelector('.kh-share button.c');if(!b)return;b.addEventListener('click',function(){
+document.querySelectorAll('.kh-share button.c').forEach(function(b){b.addEventListener('click',function(){
 var u=b.closest('.kh-share').dataset.url,d=b.dataset.done;
-b.dataset.lbl=b.textContent;
+b.dataset.lbl=b.dataset.lbl||b.textContent;
 function ok(){b.textContent=d;setTimeout(function(){b.textContent=b.dataset.lbl;},2200);}
 function fb(){var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,fb);}else{fb();}
-});})();
+});});
 </script>
 <footer><div class="wrap"><p><strong>Known Houses</strong> is an independent information guide for people buying, renting or moving home. It does not list properties and is not an agent, broker, lender or law firm. Nothing here is legal, financial or professional advice. Text is written with AI assistance and reviewed by the site owner. General information only; rules differ by country and city, so check official sources.</p><p>Contact: <a href="mailto:salatrir@gmail.com">salatrir@gmail.com</a> | <a href="https://wa.me/212612605737?text=Hello%2C%20I%20found%20Known%20Houses%20and%20I%20am%20interested%20in%20a%20partnership.">WhatsApp +212 612 605 737</a> | <a href="/partner.html">Partner with us</a> | <a href="/credits.html">Photo credits</a></p><p><a href="/pdf-tools.html">Free PDF tools</a> | <a href="https://salatrir-tech.github.io/domains/">Domains</a></p></div><div class="wrap"><nav class="fnav"><a href="/">Home</a><a href="/services/contrats-factures.html">Writing</a><a href="/buying-checklist.html">Property</a><a href="/shop.html">Products</a><a href="/store.html">Babouches</a><a href="https://qatar.knownhouses.com/">Qatar</a><a href="https://salatrir-tech.github.io/domains/">Domains</a><a href="/articles.html">Articles</a></nav></div></footer></body></html>
