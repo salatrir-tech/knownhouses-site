@@ -45,12 +45,12 @@
   <button type="button" class="c" data-done="Link copied">Copy link</button>
 </div>
 <script>
-(function(){var b=document.querySelector('.kh-share button.c');if(!b)return;b.addEventListener('click',function(){
+document.querySelectorAll('.kh-share button.c').forEach(function(b){b.addEventListener('click',function(){
 var u=b.closest('.kh-share').dataset.url,d=b.dataset.done;
-b.dataset.lbl=b.textContent;
+b.dataset.lbl=b.dataset.lbl||b.textContent;
 function ok(){b.textContent=d;setTimeout(function(){b.textContent=b.dataset.lbl;},2200);}
 function fb(){var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,fb);}else{fb();}
-});})();
+});});
 </script>
 <footer><div class="wrap"><p><strong>Known Houses</strong> is an independent information guide for people buying, renting or moving home. It does not list properties and is not an agent, broker, lender or law firm. Nothing here is legal, financial or professional advice. Text is written with AI assistance and reviewed by the site owner. General information only; rules differ by country and city, so check official sources.</p><p>Contact: <a href="mailto:salatrir@gmail.com">salatrir@gmail.com</a> | <a href="https://wa.me/212612605737?text=Hello%2C%20I%20found%20Known%20Houses%20and%20I%20am%20interested%20in%20a%20partnership.">WhatsApp +212 612 605 737</a> | <a href="/partner.html">Partner with us</a> | <a href="/credits.html">Photo credits</a></p><p><a href="https://salatrir-tech.github.io/domains/">Domains</a></p></div><div class="wrap"><nav class="fnav"><a href="/">Home</a><a href="/services/contrats-factures.html">Writing</a><a href="/buying-checklist.html">Property</a><a href="/shop.html">Products</a><a href="/store.html">Babouches</a><a href="https://qatar.knownhouses.com/">Qatar</a><a href="https://salatrir-tech.github.io/domains/">Domains</a><a href="/articles.html">Articles</a></nav></div></footer></body></html>

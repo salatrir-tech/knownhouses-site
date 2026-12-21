@@ -37,12 +37,12 @@ footer{background:#0f2a43;color:#c5d3e0;padding:1.6rem 0;font-size:.9rem}footer 
   <button type="button" class="c" data-done="Lien copié">Copier le lien</button>
 </div>
 <script>
-(function(){var b=document.querySelector('.kh-share button.c');if(!b)return;b.addEventListener('click',function(){
+document.querySelectorAll('.kh-share button.c').forEach(function(b){b.addEventListener('click',function(){
 var u=b.closest('.kh-share').dataset.url,d=b.dataset.done;
-b.dataset.lbl=b.textContent;
+b.dataset.lbl=b.dataset.lbl||b.textContent;
 function ok(){b.textContent=d;setTimeout(function(){b.textContent=b.dataset.lbl;},2200);}
 function fb(){var ta=document.createElement('textarea');ta.value=u;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,fb);}else{fb();}
-});})();
+});});
 </script>
 <footer><div class="wrap"><p><strong>Known Houses</strong> · document writing service. Drafts are prepared on the information you provide and reviewed before sending. This is a writing service, not legal, tax or accounting advice; for advice that fits your case talk to a licensed professional. Text is prepared with AI assistance and reviewed by the site owner.</p><p>Contact: <a href="mailto:salatrir@gmail.com">salatrir@gmail.com</a> | <a href="https://wa.me/212612605737">WhatsApp +212 612 605 737</a> | <a href="/">knownhouses.com</a></p><p><a href="https://salatrir-tech.github.io/domains/">Domaines à vendre</a></p></div><div class="wrap"><nav class="fnav"><a href="/">Home</a><a href="/services/contrats-factures.html">Writing</a><a href="/buying-checklist.html">Property</a><a href="/shop.html">Products</a><a href="/store.html">Babouches</a><a href="https://qatar.knownhouses.com/">Qatar</a><a href="https://salatrir-tech.github.io/domains/">Domains</a><a href="/articles.html">Articles</a></nav></div></footer></body></html>
